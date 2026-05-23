@@ -1,0 +1,8 @@
+services:
+  playwright:
+    build: .
+    volumes:
+      # Mount report and result dirs back to the host so the HTML report
+      # is viewable after the container exits.
+      - ./playwright-report:/app/playwright-report
+      - ./test-results:/app/test-results

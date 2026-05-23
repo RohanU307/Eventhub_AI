@@ -1,0 +1,28 @@
+# Dependencies — reinstalled inside the image
+node_modules/
+**/node_modules/
+
+# App source not needed by tests (tests run against external URL)
+backend/
+frontend/
+
+# Git and editor metadata
+.git/
+.gitignore
+.claude/
+
+# Generated test output
+playwright-report/
+test-results/
+
+# CI/CD config — not needed at runtime
+.github/
+
+# Docs
+docs/
+README.md
+CLAUDE.md
+
+# Misc
+.DS_Store
+*.log
